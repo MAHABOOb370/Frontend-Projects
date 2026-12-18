@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerConnect - Job Portal</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h1 class="logo">CareerConnect</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#jobs">Find Jobs</a>
+            <a href="#applications">My Applications</a>
+        </nav>
+
+        <button class="login-btn" id="loginBtn">Login</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Find Your Dream Job Today</h2>
+            <p>Discover thousands of job opportunities from top companies.</p>
+
+            <div class="search-box">
+                <input type="text" id="searchInput"
+                    placeholder="Job title or company name">
+
+                <select id="locationFilter">
+                    <option value="All">All Locations</option>
+                    <option value="Bangalore">Bangalore</option>
+                    <option value="Hyderabad">Hyderabad</option>
+                    <option value="Chennai">Chennai</option>
+                    <option value="Remote">Remote</option>
+                </select>
+
+                <button id="searchBtn">Search Jobs</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container" id="jobs">
+
+        <div class="section-heading">
+            <div>
+                <h2>Latest Job Openings</h2>
+                <p>Explore opportunities that match your skills.</p>
+            </div>
+
+            <select id="categoryFilter">
+                <option value="All">All Categories</option>
+                <option value="IT">IT & Software</option>
+                <option value="Design">Design</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Data">Data</option>
+            </select>
+        </div>
+
+        <p id="jobCount" class="job-count"></p>
+
+        <div class="job-container" id="jobContainer"></div>
+
+        <!-- My Applications -->
+        <section class="applications-section" id="applications">
+            <h2>My Applications</h2>
+            <p>Jobs you have applied for.</p>
+
+            <div class="application-container" id="applicationContainer"></div>
+        </section>
+
+    </main>
+
+    <!-- Job Details Modal -->
+    <div class="modal" id="jobModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">&times;</button>
+            <div id="jobDetails"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <h2>CareerConnect</h2>
+        <p>Connecting talent with opportunity.</p>
+        <p>© 2026 CareerConnect. All rights reserved.</p>
+    </footer>
+
+    <script src="./index.js"></script>
+</body>
+</html>

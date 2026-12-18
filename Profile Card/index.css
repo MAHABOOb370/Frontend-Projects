@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* Profile Card */
+.profile-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: #ffffff;
+    padding: 35px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Profile Image */
+.profile-Image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #667eea;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* Name */
+.profile-card h3 {
+    color: #333333;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Job Title */
+.profile-card h1 {
+    color: #667eea;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+/* Description */
+.profile-card p {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+/* Skills Heading */
+.profile-card h2 {
+    color: #333333;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Skills Container */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* Individual Skills */
+.skills span {
+    background-color: #eef0ff;
+    color: #5265c5;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Social Links */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #333333;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: #667eea;
+}
+
+/* Contact Button */
+.profile-card button {
+    background-color: #667eea;
+    color: #ffffff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.profile-card button:hover {
+    background-color: #4c5bc0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .profile-card {
+        padding: 25px 18px;
+    }
+
+    .profile-card h3 {
+        font-size: 21px;
+    }
+
+    .profile-card h1 {
+        font-size: 18px;
+    }
+
+    .profile-Image {
+        width: 130px;
+        height: 130px;
+    }
+}
