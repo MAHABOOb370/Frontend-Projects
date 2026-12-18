@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Clone</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="container">
+            <div class="logo">Flipkart</div>
+
+            <div class="search">
+                <input type="text" id="search" placeholder="Search for products">
+            </div>
+
+            <div class="login">
+                <button type="button">Login</button>
+            </div>
+
+            <div class="cart">
+                <button class="cart-btn" type="button">
+                    Cart (<span id="cartCount">0</span>)
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Categories -->
+    <section id="categories">
+        <div class="category-list">
+            <a href="#electronics">Electronics</a>
+            <a href="#fashion">Fashion</a>
+            <a href="#home">Home</a>
+            <a href="#appliances">Appliances</a>
+            <a href="#beauty">Beauty</a>
+            <a href="#toys">Toys</a>
+        </div>
+    </section>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Big Billion Days Sale</h1>
+            <p>Discover amazing deals on your favourite products!</p>
+            <button type="button" class="shop-btn" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+                Shop Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="product-section" id="products">
+        <h2>Best Deals For You</h2>
+
+        <div class="product-container" id="productContainer">
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ88vyWo_vQajDcE97uqY5RZLbnmZLDWUToCjKVWTDJcg&s=10" alt="iPhone 15">
+                <h3>iPhone 15</h3>
+                <p class="price">₹59,999</p>
+                <button type="button" class="add-cart-btn" data-id="1">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZV_CWZebu49qh1nPMLKK8Di7ceFIQYg3OvEELFztVpA&s=10" alt="Samsung Galaxy S24">
+                <h3>Samsung Galaxy S24</h3>
+                <p class="price">₹49,999</p>
+                <button type="button" class="add-cart-btn" data-id="2">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDr4uN2hRUGNos_T5igjf1sDi4iS57Toffp0o9GFQCOg&s=10" alt="Headphones">
+                <h3>Headphones</h3>
+                <p class="price">₹1,499</p>
+                <button type="button" class="add-cart-btn" data-id="3">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRz-eREgkeK8kjbhoLIL6E6lj3G3etsYjmsL_RtwGG6A&s=10" alt="Smart Watch">
+                <h3>Smart Watch</h3>
+                <p class="price">₹2,499</p>
+                <button type="button" class="add-cart-btn" data-id="4">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz-znFJr8zUyxNI36qpGJi94K6fjryaXmy0lynWvEj4A&s=10" alt="HP Laptop">
+                <h3>HP Laptop</h3>
+                <p class="price">₹45,999</p>
+                <button type="button" class="add-cart-btn" data-id="5">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu5jY06rjQbp11-R9to5_vP3k-w4Bc26tNu_0ckBa9lg&s" alt="Boat Speaker">
+                <h3>Boat Speaker</h3>
+                <p class="price">₹1,999</p>
+                <button type="button" class="add-cart-btn" data-id="6">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKgMkp7st-EkWhyOS5dJR5W9lYwlLa9xtSX99oAFu-MQ&s=10" alt="Canon Camera">
+                <h3>Canon Camera</h3>
+                <p class="price">₹39,999</p>
+                <button type="button" class="add-cart-btn" data-id="7">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsUoWt6lONxfaz8m_XHYiGBKVly8LAi0tgKWG_IaBRFA&s=10" alt="Wireless Mouse">
+                <h3>Wireless Mouse</h3>
+                <p class="price">₹799</p>
+                <button type="button" class="add-cart-btn" data-id="8">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Shopping Cart -->
+    <section class="cart-section" id="shopping-cart">
+        <h2>Shopping Cart</h2>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <p id="cartTotal">Total: ₹0</p>
+
+        <button type="button" id="clearCart">Clear Cart</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-logo">
+                <h2>Flipkart Clone</h2>
+                <p>Your one-stop shopping destination.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">About Us</a>
+                <a href="#home">Contact Us</a>
+                <a href="#home">Privacy Policy</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Flipkart Clone. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./index.js"></script>
+
+</body>
+</html>

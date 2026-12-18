@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My To-Do List</h1>
+            <p>Organise your day, one task at a time!</p>
+        </header>
+
+        <section class="summary">
+            <div class="summary-card">
+                <h2 id="totalTasks">0</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="summary-card">
+                <h2 id="completedTasks">0</h2>
+                <p>Completed</p>
+            </div>
+
+            <div class="summary-card">
+                <h2 id="pendingTasks">0</h2>
+                <p>Pending</p>
+            </div>
+        </section>
+
+        <section class="task-form">
+            <h2>Add New Tasks</h2>
+
+            <form id="taskForm">
+                <input type="text" id="taskInput" placeholder="Enter your task...." required>
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+
+        <section class="filter-section">
+            <button class="filter-btn-active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="pending">
+                Pending
+            </button>
+
+            <button class="fliter-btn" data-filter="completed">
+                Completed
+            </button>
+        </section>
+
+        <section class="tasks-section">
+            <h2>My Tasks</h2>
+
+            <ul id="taskList">
+                <li class="empty-message">
+                    No tasks added yet
+                </li>
+            </ul>
+        </section>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>

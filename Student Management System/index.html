@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2>StudentMS</h2>
+        <span>Student Management System</span>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Header -->
+        <header class="page-header">
+            <div>
+                <h1>Student Dashboard</h1>
+                <p>Manage your student records easily.</p>
+            </div>
+            <button id="addStudentBtn">+ Add Student</button>
+        </header>
+
+        <!-- Dashboard Cards -->
+        <section class="dashboard">
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Active Students</h3>
+                <p id="activeStudents">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Inactive Students</h3>
+                <p id="inactiveStudents">0</p>
+            </div>
+        </section>
+
+        <!-- Student Form -->
+        <section class="form-section" id="studentFormSection">
+            <h2 id="formTitle">Add New Student</h2>
+
+            <form id="studentForm">
+
+                <input type="hidden" id="studentId">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="studentName">Full Name</label>
+                        <input type="text" id="studentName"
+                            placeholder="Enter student name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentEmail">Email</label>
+                        <input type="email" id="studentEmail"
+                            placeholder="Enter email address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentPhone">Phone Number</label>
+                        <input type="tel" id="studentPhone"
+                            placeholder="Enter phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentCourse">Course</label>
+                        <select id="studentCourse" required>
+                            <option value="">Select Course</option>
+                            <option value="Computer Science">Computer Science</option>
+                            <option value="Electrical Engineering">Electrical Engineering</option>
+                            <option value="Mechanical Engineering">Mechanical Engineering</option>
+                            <option value="Civil Engineering">Civil Engineering</option>
+                            <option value="Business Administration">Business Administration</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentStatus">Status</label>
+                        <select id="studentStatus" required>
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" id="saveBtn">Save Student</button>
+                    <button type="button" id="cancelBtn">Cancel</button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- Student Records -->
+        <section class="records-section">
+
+            <div class="records-header">
+                <div>
+                    <h2>Student Records</h2>
+                    <p>View and manage all student information.</p>
+                </div>
+
+                <input type="text" id="searchInput"
+                    placeholder="Search students...">
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Course</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTableBody">
+                        <tr>
+                            <td colspan="7">No students found.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 StudentMS. All Rights Reserved.</p>
+    </footer>
+
+    <script src="./index.js"></script>
+
+</body>
+</html>
